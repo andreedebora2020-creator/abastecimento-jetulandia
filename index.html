@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abastecimento Jetulândia</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div id="login">
+    <h1>JETULÂNDIA</h1>
+    <h3>Transportes Rodoviários</h3>
+    <input type="text" id="user" placeholder="Usuário">
+    <input type="password" id="pass" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+</div>
+
+<div id="app" style="display:none;">
+    <h2>Dashboard</h2>
+    <canvas id="grafico"></canvas>
+
+    <h3>Novo Abastecimento</h3>
+    <input type="date" id="data">
+    <input type="text" id="placa" placeholder="Placa">
+    <input type="number" id="km" placeholder="Quilometragem">
+    <input type="number" id="litros" placeholder="Litros">
+    <input type="number" id="valor" placeholder="Valor">
+    <button onclick="salvar()">Salvar</button>
+
+    <h3>Relatório</h3>
+    <div id="relatorio"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
